@@ -1,0 +1,18 @@
+search:
+  character: silent
+  ascension: 0
+  act: 1
+  attempts: 40
+  limit: 2
+
+filters:
+  boss_any_of: []
+  ancient_any_of: []
+  event_any_of: []
+  fixed_relic_any_of: []
+  path:
+    must_include:
+      - Shop
+    min_shops: 1
+    reward_any_card:
+      - Backflip

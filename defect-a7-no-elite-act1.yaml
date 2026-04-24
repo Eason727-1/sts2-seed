@@ -1,0 +1,18 @@
+search:
+  character: defect
+  ascension: 7
+  act: 1
+  attempts: 200
+  limit: 5
+
+filters:
+  boss_any_of: []
+  ancient_any_of: []
+  event_any_of: []
+  fixed_relic_any_of: []
+  path:
+    must_include: []
+    min_elites: 0
+    max_elites: 0
+    min_shops: 0
+    min_unknowns: 0
